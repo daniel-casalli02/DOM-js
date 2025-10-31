@@ -1,222 +1,237 @@
 @import url('https://fonts.googleapis.com/css2?family=Lacquer&display=swap');
 
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body{
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-    font-family: "Lacquer";
-}
-
-
-header {
-    background-color: rgb(123, 131, 179);
-    color: rgb(7, 3, 0);
-    padding: 40px;
-    text-align: center;
-}
-main{
-    background-color: rgb(230, 226, 226);
-    flex: 1;
-    padding: 48px 38px;
-    width: 100%;
-}
-
-about-section, Hobbies{
-    display: block;
-    background-color: aliceblue;
-    width: 80%;
-    margin: 0 auto;
-    padding: 40px;
-    border-radius: 12px;
-    margin-bottom: 30px;
-}
-
-#titulo-sobre-mim{
-    font-size: 40px;
-    border-bottom: 2px solid rgb(123, 131, 179);
-    margin-bottom: 15px;
-}
-#titulo-Hobbies{
-    font-size: 40px;
-    border-bottom: 2px solid rgb(123, 131, 179);
-    margin-bottom: 20px;
-}
-
-.texto-sobre-mim{
-    font-size: 30px;
-}
-
-ul{
-    list-style: none;
-    padding: 0;
-    display: flex;
-    gap: 12px;
-}
-
-li{
-    background-color: rgb(159, 169, 224);
-    padding: 12px;
-    border-left: 4px rgb(123, 131, 179);
-    font-size: 16px;
-    min-width: 250px;
-}
-
-li:hover{
-    background-color: lightseagreen;
-    transform: translateX(5px);
-    transition: all 0.3s ease;
-}
-
-contact{
-    display: block;
-    background-color: aliceblue;
-    width: 80%;
-    margin: 0 auto;
-    padding: 40px;
-    border-radius: 12px;
-    margin-bottom: 30px;
-}
-
-contact h2{
-    margin-bottom: 8px;
-    font-size: 30px;
-    text-align: center;
-}
-
-contact p{
-    text-align: center;
-    font-size: 22px;
-}
-
-contact a{
-    color: blue;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 0.5rem 1rem;
-    margin: 0 0.5rem;
-    border: 2px solid blue;
-    border-radius: 25px;
-    display: inline-block;
-    transition: all 0.3s ease;
-    
-}
-
-contact a:hover{
-    background-color: blue;
-    color: whitesmoke;
-    transform: translateY(-2px);
-}
-
-footer{
-    background-color:  rgb(123, 131, 179);
-    color: whitesmoke;
-    text-align: center;
-    padding: 2rem;
-    width: 100%;
-}
-
-footer p{
-    font-size: 2rem;
-}
-
-@media (max-width: 768px) {
-    about-section,
-    Hobbies,
-    contact {
-        width: 90%;
-        padding: 20px;
-    }
-
-    h1 {
-        font-size: 2.5rem;
-    }
-
-    header p {
-        font-size: 1rem;
-    }
-
-    #titulo-sobre-mim,
-    #titulo-Hobbies {
-        font-size: 2.5rem;
-    }
-
-    .texto-sobre-mim {
-        font-size: 1.5rem;
-    }
-
-    contact h2 {
-        font-size: 1.5rem;
-    }
-
-    contact p {
-        font-size: 1rem;
-    }
-
-    footer p {
-        font-size: 1rem;
-    }
-
-    ul {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    li {
-        min-width: unset;
-        width: 100%;
-        text-align: center;
-    }
-
-    contact a {
-        display: block;
-        margin: 1rem auto;
-    }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    transition: background-color 0.5s, color 0.5s;
-    margin: 0;
-    padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Lacquer", Arial, sans-serif;
+  text-align: center;
+  transition: background-color 0.5s, color 0.5s;
+}
+
+header {
+  background-color: rgb(123, 131, 179);
+  color: rgb(7, 3, 0);
+  padding: 40px;
+  text-align: center;
 }
 
 main {
-    margin-top: 120px;
+  background-color: rgb(230, 226, 226);
+  flex: 1;
+  padding: 48px 38px;
+  width: 100%;
 }
 
-body.claro {
-    background-color: rgb(255, 255, 255);
-    color: black;
+about-section,
+Hobbies {
+  display: block;
+  background-color: aliceblue;
+  width: 80%;
+  margin: 0 auto 30px;
+  padding: 40px;
+  border-radius: 12px;
 }
 
-body.escuro {
-    background-color: rgb(0, 0, 0);
-    color: rgb(255, 255, 255);
+#titulo-sobre-mim,
+#titulo-Hobbies {
+  font-size: 40px;
+  border-bottom: 2px solid rgb(123, 131, 179);
+  margin-bottom: 15px;
 }
 
-h1 {
-    transition: color 0.4s;
+.texto-sobre-mim {
+  font-size: 30px;
 }
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+li {
+  background-color: rgb(159, 169, 224);
+  padding: 12px;
+  font-size: 16px;
+  min-width: 250px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+li:hover {
+  background-color: lightseagreen;
+  transform: translateX(5px);
+}
+
+contact {
+  display: block;
+  background-color: aliceblue;
+  width: 80%;
+  margin: 0 auto 30px;
+  padding: 40px;
+  border-radius: 12px;
+}
+
+contact h2 {
+  margin-bottom: 8px;
+  font-size: 30px;
+}
+
+contact p {
+  font-size: 22px;
+}
+
+contact a {
+  color: blue;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border: 2px solid blue;
+  border-radius: 25px;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+contact a:hover {
+  background-color: blue;
+  color: whitesmoke;
+  transform: translateY(-2px);
+}
+
+footer {
+  background-color: rgb(123, 131, 179);
+  color: whitesmoke;
+  text-align: center;
+  padding: 2rem;
+  width: 100%;
+}
+
+footer p {
+  font-size: 2rem;
+}
+
 
 button {
-    background-color: cornflowerblue;
-    color: aliceblue;
-    border: none;
-    padding: 12px 24px;
-    font-size: 1rem;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: all 0.3s;
-    margin-top: 20px;
+  background-color: cornflowerblue;
+  color: aliceblue;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-top: 20px;
 }
 
 button:hover {
-    background-color: royalblue;
+  background-color: royalblue;
+}
+
+
+body.escuro {
+  background-color: #1e1e2e;
+  color: white;
+}
+
+body.escuro header {
+  background-color: #2a2a3b;
+  color: white;
+}
+
+body.escuro main {
+  background-color: #1e1e2e;
+  color: white;
+}
+
+body.escuro about-section,
+body.escuro Hobbies,
+body.escuro contact {
+  background-color: #2e2e40;
+  color: white;
+}
+
+body.escuro li {
+  background-color: #3b3b5c;
+  color: white;
+}
+
+body.escuro li:hover {
+  background-color: #5a5a8b;
+}
+
+body.escuro contact a {
+  color: #a3baff;
+  border-color: #a3baff;
+}
+
+body.escuro contact a:hover {
+  background-color: #a3baff;
+  color: #1e1e2e;
+}
+
+body.escuro footer {
+  background-color: #2a2a3b;
+  color: white;
+}
+
+
+@media (max-width: 768px) {
+  about-section,
+  Hobbies,
+  contact {
+    width: 90%;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  header p {
+    font-size: 1rem;
+  }
+
+  #titulo-sobre-mim,
+  #titulo-Hobbies {
+    font-size: 2.5rem;
+  }
+
+  .texto-sobre-mim {
+    font-size: 1.5rem;
+  }
+
+  contact h2 {
+    font-size: 1.5rem;
+  }
+
+  contact p {
+    font-size: 1rem;
+  }
+
+  footer p {
+    font-size: 1rem;
+  }
+
+  ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  li {
+    width: 100%;
+    text-align: center;
+  }
+
+  contact a {
+    display: block;
+    margin: 1rem auto;
+  }
 }
